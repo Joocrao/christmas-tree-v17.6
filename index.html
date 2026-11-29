@@ -34,10 +34,15 @@
         100% { background-position: 0% 200%; }
       }
     </style>
-    <script type="module" crossorigin src="./assets/index-CZPyPNXc.js"></script>
+    <script>window.__pinkStar=new URLSearchParams(location.search).has("pinkstar");</script>
+  <script type="module" crossorigin src="./assets/index-CZPyPNXc.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BeE7YxDE.css">
   </head>
   <body>
     <div id="root"></div>
+  <script>
+window.addEventListener('error',function(e){var d=document.getElementById('errbox');if(!d){d=document.createElement('div');d.id='errbox';d.style.cssText='position:fixed;top:0;left:0;right:0;background:#7b1113;color:#fff;font:12px monospace;padding:8px;z-index:99999;white-space:pre-wrap';document.body.appendChild(d);}d.textContent+='\n'+(e.message||e.type)+(e.filename?' @'+e.filename.split('/').pop():'');});
+window.addEventListener('unhandledrejection',function(e){var d=document.getElementById('errbox');if(!d){d=document.createElement('div');d.id='errbox';d.style.cssText='position:fixed;top:0;left:0;right:0;background:#7b1113;color:#fff;font:12px monospace;padding:8px;z-index:99999;white-space:pre-wrap';document.body.appendChild(d);}d.textContent+='\nPROMISE: '+String(e.reason);});
+</script>
   </body>
 </html>
